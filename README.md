@@ -1,5 +1,5 @@
 # RedPitayaMCA
-Multichannel Pulss height analyzer for Red Pitaya
+Multichannel Pulse height analyzer for Red Pitaya
 
 This repository contains a set of files that can be used to run the multichannel Pulse Height Analyzer of [Pavel Demin](https://pavel-demin.github.io/red-pitaya-notes/mcpha/) on a Red Pitaya Gen 2 board. Important to mention is that the scope part is not integrated in this set of files. All credits to him. This works is only an adaption to make (part of) his software work on the Red Pitaya gen 2 board.
 
