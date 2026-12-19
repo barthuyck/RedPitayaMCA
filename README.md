@@ -1,2 +1,27 @@
 # RedPitayaMCA
-Multichannel analyzer for Red Pitaya - OS 3
+Multichannel Puls height analyzer for Red Pitaya
+
+This repository contains a set of files that can be used to run the multichannel puls heigt analyzer of [Pavel Demin](Multichannel Pulse Height Analyzer) on a Red Pitaya Gen 2 board. Important to menstion is that the scope part is not integrated in this set of files. All credits to him. This works is only an adapation to make (part of) his software work on the Red Piatya gen 2 board.
+
+This software is tested on a [STEMlab 125-14 PRO Gen 2](https://redpitaya.com/stemlab-125-14-gen2/). The installed version os the operating system ins [3.00-57](https://redpitaya.com/rtd-iframe/?iframe=https://redpitaya.readthedocs.io/en/latest/developerGuide/hardware/hardware.html).
+
+How to make this software work:
+1) Log in with SSH to your red pitaya
+
+	ssh root@rp-xxxxxx.local
+
+2) Copy the files to your red pitaya by cloning this repository
+
+	git clone https://github.com/barthuyck/RedPitayaMCA.git
+
+3) Compile the server with "make" in the "server" directory.
+
+4) Move one directory up and start the software with "start.sh". De FPGA image will be loaded and the server started
+
+5) Copy the "client" files to your computer. These files contain the orignal client files from [Pavel Demin](https://pavel-demin.github.io/red-pitaya-notes/mcpha/). In only tested te python version.
+
+6) Install the nescessairy python libraries
+
+	sudo apt-get install python3-numpy python3-matplotlib python3-pyqt6
+	
+7) Run python3 mcpha.py. Be aware: only the two histogram tabs will work! 
