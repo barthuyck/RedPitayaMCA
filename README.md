@@ -19,7 +19,16 @@ Option 1: remote controlled user interface:
 
 3) Compile the server with "make" in the "/remote/server" directory.
 
-4) Move one directory up and start the software with "start.sh". De FPGA image will be loaded and the server started. (in case it is not working, verify the directories first)
+4) Move one directory up and start the software with "start.sh". De FPGA image will be loaded and the server started. In case it is not working:
+	a) is our OS writable? if not: 
+	
+		$ rw
+	
+	b) is the script exceutable? if not: 
+	
+		$ chmod -x ./start.sh
+		
+	c) Verify the directories. Can all files be found?
 
 5) Copy the "client" files to your computer. These files contain the original client files from [Pavel Demin](https://pavel-demin.github.io/red-pitaya-notes/mcpha/) and are not adapted. I only used and tested the Python version.
 
@@ -31,10 +40,12 @@ Option 1: remote controlled user interface:
 
 Option 2: use the webapp.
 
-8) [Copy the files]{https://redpitaya.readthedocs.io/en/latest/developerGuide/software/app_development/webapp/firstApp.html} in the webapp directory to the appropriate directory:
+8) Copy [the files]{https://redpitaya.readthedocs.io/en/latest/developerGuide/software/app_development/webapp/firstApp.html} in the webapp directory to the appropriate directory:
 
 	$ cd /opt/redpitaya/www/apps
-	$ cp -r /root/RedPitayaMCA/\webapp ./mcpha
+	
+	$ cp -r /root/RedPitayaMCA/webapp/ ./mcpha
+	
 	$ cd mcpha
 	
 9) Build the c-code (Remark, in case you moved the FPGA-image to an other directory, adapt the c-code. To do this search for the line with the word "fpgautil")
