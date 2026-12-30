@@ -18,12 +18,13 @@ body {
 #hello_message {
     padding-top: 20px;
     margin-bottom: 20px;
-
+	text-align: center;
+	font-size: xx-large;
 }
 
 #placeholder {
 	min-width: 400px;
-	min-height: 400px;
+	height: 80%;
     margin: 2 auto;
 }
 
@@ -57,7 +58,7 @@ input {
 }
 
 #thresholdlabel{
-	align: right;
+	align: center;
 }
 
 .content {
@@ -86,9 +87,11 @@ input {
             text-align: center;
             color: white;
         }
+ 
 
-
-  
+#faketxt {
+	color : #333333;
+	opacity: 0;
 }
 
 @media screen and (width >= 600px) {

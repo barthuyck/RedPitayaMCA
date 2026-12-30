@@ -19,7 +19,7 @@
             <div id='hello_message'>Connecting...</div>
 			<div id='placeholder'></div>
 			<div id='value'>---</div>
-			<p>This area contains the primary content of the webpage. This area contains the primary content of the webpage. This area contains the primary content of the webpage.This area contains the primary content of the webpage.</p>
+			<p id="faketxt"> no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text no text </p>
         </main>
 
         <aside class="sidebar">
@@ -74,12 +74,10 @@
 					<label for="negativeCH1">Negative CH1</label><br />
 					<input type="checkbox" id="negativeCH2" name="negativeCH2" />
 					<label for="negativeCH2">Negative CH2</label><br />
-					<input type="checkbox" id="synchronoushistogram" name="synchronoushistogram" />
-					<label for="synchronoushistogram">Synchronous histogram</label>
-				</div>
-				
-			</fieldset>
-			
+					<!-- <input type="checkbox" id="synchronoushistogram" name="synchronoushistogram" />
+					<label for="synchronoushistogram">Synchronous histogram</label> -->
+				</div>				
+			</fieldset>			
 			
 			<fieldset>
 				<legend>Choose your chart features:</legend>
@@ -89,43 +87,26 @@
 					<input type="checkbox" id="threshold" name="threshold" />
 					<label for="threshold">Amplitude Threshold</label>
 				</div><br />
-				<label id="thresholdlabel">
-					Min: <input type="number" id="threshold_min" value="20" min="0" max="4000">					
-			   </label><br />
-			   <label id="thresholdlabel">
-					Max: <input type="number" id="threshold_max" value="4090" min="100" max="4095">					
-			   </label>
+				<div>
+					<label id="thresholdlabel">	Min - Max: </label><input type="number" id="threshold_min" value="20" min="0" max="4000"> - <input type="number" id="threshold_max" value="4090" min="100" max="4095">			   
+				</div><br />			   
+			   <div>
+					<label for="binfactor">Rebin factor:</label>
+					<select name="decimation" id="decimation">					
+					  <option value="1">1</option>
+					  <option value="2">2</option>					
+					  <option value="4">4</option>
+					  <option value="8">8</option>					  
+					</select>
+				</div>
 			</fieldset>
 			
         </aside>
     </div>
 
     <footer class="footer">
-        <p>&copy; 2026 My Website. All rights reserved.</p>
+        <p>&copy; 2027</p>
     </footer>
 
-
-
-   	<div id='content'>
-	
-	
-	
-	
-	<div class="wrapper">
-		<div class="col1">
-			
-		</div>
-		<div class="col2">
-		
-		
-			
-			
-			
-			
-		</div>
-	</div>
-		
-   	</div>
-	
 </body>
 </html>

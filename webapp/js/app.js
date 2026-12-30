@@ -299,8 +299,8 @@
 			$("#Start_button").text("Pause");			
 			
 			// $('#value').text(parseFloat(100.222).toFixed(3) + "ns");
-			$("#Reset_button,#Save_hist_button,Save_figure_button,#channelselection, #hours, #minutes, #seconds, #negativeCH1, #negativeCH2, #synchronoushistogram, #decimation, #threshold").prop('disabled', true);
-			//$("#Reset_button,#Save_hist_button,Save_figure_button").css("color", "grey");
+			$("#Reset_button,#Save_hist_button,#Save_figure_button,#channelselection, #hours, #minutes, #seconds, #negativeCH1, #negativeCH2, #synchronoushistogram, #decimation, #threshold").prop('disabled', true);
+			$("#Reset_button,#Save_hist_button,#Save_figure_button").css("color", "grey");
 			
 		}
 		// timer
@@ -327,7 +327,8 @@
 		MCPHA.isAcquiring = false;
 		MCPHA.sendCommand(10, MCPHA.channel, 0); // code, kanaal, stopcommmando - set timer mode (0 for stop, 1 for running)
 		$("#Start_button").text("(Re)start");
-		$("#Reset_button,#Save_hist_button,Save_figure_button,#channelselection, #hours, #minutes, #seconds, #negativeCH1, #negativeCH2, #synchronoushistogram, #decimation, #threshold").prop('disabled', false);		
+		$("#Reset_button,#Save_hist_button,#Save_figure_button,#channelselection, #hours, #minutes, #seconds, #negativeCH1, #negativeCH2, #synchronoushistogram, #decimation, #threshold").prop('disabled', false);	
+		$("#Reset_button,#Save_hist_button,#Save_figure_button").css("color", "black");		
 	};
 	
 	

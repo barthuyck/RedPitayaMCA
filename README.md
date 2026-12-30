@@ -40,7 +40,7 @@ Option 1: remote controlled user interface:
 
 Option 2: use the webapp.
 
-8) Move the files in the webapp directory [to the appropriate directory]{https://redpitaya.readthedocs.io/en/latest/developerGuide/software/app_development/webapp/firstApp.html}:
+8) Move the files in the webapp directory [to the appropriate directory](https://redpitaya.readthedocs.io/en/latest/developerGuide/software/app_development/webapp/firstApp.html):
 
 		$ cd /opt/redpitaya/www/apps	
 	
@@ -55,6 +55,6 @@ Option 2: use the webapp.
 10) Go the the webserver and click on the application. I should work.
 
 
-known issues or 'features'-
+known issues / features':
 - The scope and generator of the python UI are not working. This is intended.
-- 
+- The 'save figure' button is not working in the webUI.
