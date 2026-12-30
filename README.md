@@ -40,17 +40,17 @@ Option 1: remote controlled user interface:
 
 Option 2: use the webapp.
 
-8) Copy [the files]{https://redpitaya.readthedocs.io/en/latest/developerGuide/software/app_development/webapp/firstApp.html} in the webapp directory to the appropriate directory:
+8) Move the files in the webapp directory [to the appropriate directory]{https://redpitaya.readthedocs.io/en/latest/developerGuide/software/app_development/webapp/firstApp.html}:
 
-	$ cd /opt/redpitaya/www/apps
+		$ cd /opt/redpitaya/www/apps	
 	
-	$ cp -r /root/RedPitayaMCA/webapp/ ./mcpha
+		$ cp -r /root/RedPitayaMCA/webapp/ ./mcpha
 	
-	$ cd mcpha
+		$ cd mcpha
 	
 9) Build the c-code (Remark, in case you moved the FPGA-image to an other directory, adapt the c-code. To do this search for the line with the word "fpgautil")
 
-	$ make INSTALL_DIR=/opt/redpitaya
+		$ make INSTALL_DIR=/opt/redpitaya
 	
 10) Go the the webserver and click on the application. I should work.
 
